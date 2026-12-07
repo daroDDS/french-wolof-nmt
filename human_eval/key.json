@@ -1,0 +1,772 @@
+[
+ {
+  "item": 1,
+  "sent": 2925,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 2,
+  "sent": 1529,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 3,
+  "sent": 2134,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 4,
+  "sent": 364,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 5,
+  "sent": 2932,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 6,
+  "sent": 1869,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 7,
+  "sent": 2800,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 8,
+  "sent": 972,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 9,
+  "sent": 1903,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 10,
+  "sent": 14,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 11,
+  "sent": 2932,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 12,
+  "sent": 805,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 13,
+  "sent": 805,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 14,
+  "sent": 680,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 15,
+  "sent": 1940,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 16,
+  "sent": 2932,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 17,
+  "sent": 313,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 18,
+  "sent": 2705,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 19,
+  "sent": 267,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 20,
+  "sent": 2621,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 21,
+  "sent": 1940,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 22,
+  "sent": 359,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 23,
+  "sent": 2045,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 24,
+  "sent": 14,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 25,
+  "sent": 2620,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 26,
+  "sent": 972,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 27,
+  "sent": 364,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 28,
+  "sent": 364,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 29,
+  "sent": 2621,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 30,
+  "sent": 958,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 31,
+  "sent": 359,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 32,
+  "sent": 1529,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 33,
+  "sent": 2594,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 34,
+  "sent": 1805,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 35,
+  "sent": 1559,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 36,
+  "sent": 958,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 37,
+  "sent": 2555,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 38,
+  "sent": 2620,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 39,
+  "sent": 313,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 40,
+  "sent": 2738,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 41,
+  "sent": 1940,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 42,
+  "sent": 2738,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 43,
+  "sent": 2045,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 44,
+  "sent": 2705,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 45,
+  "sent": 2742,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 46,
+  "sent": 1502,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 47,
+  "sent": 1736,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 48,
+  "sent": 2493,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 49,
+  "sent": 2134,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 50,
+  "sent": 680,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 51,
+  "sent": 2705,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 52,
+  "sent": 267,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 53,
+  "sent": 1903,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 54,
+  "sent": 1502,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 55,
+  "sent": 1664,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 56,
+  "sent": 2594,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 57,
+  "sent": 359,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 58,
+  "sent": 2555,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 59,
+  "sent": 14,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": true
+ },
+ {
+  "item": 60,
+  "sent": 2012,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 61,
+  "sent": 1502,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 62,
+  "sent": 2373,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 63,
+  "sent": 14,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 64,
+  "sent": 2742,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 65,
+  "sent": 2045,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 66,
+  "sent": 2493,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 67,
+  "sent": 2012,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 68,
+  "sent": 2738,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 69,
+  "sent": 958,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 70,
+  "sent": 2742,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 71,
+  "sent": 2632,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 72,
+  "sent": 2621,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 73,
+  "sent": 1529,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 74,
+  "sent": 2632,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 75,
+  "sent": 1736,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 76,
+  "sent": 2012,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 77,
+  "sent": 2134,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 78,
+  "sent": 1903,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 79,
+  "sent": 2800,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 80,
+  "sent": 1262,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 81,
+  "sent": 1529,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": true
+ },
+ {
+  "item": 82,
+  "sent": 1262,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 83,
+  "sent": 972,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 84,
+  "sent": 1869,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 85,
+  "sent": 2555,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 86,
+  "sent": 2742,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": true
+ },
+ {
+  "item": 87,
+  "sent": 1559,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 88,
+  "sent": 2620,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 89,
+  "sent": 2800,
+  "system": "transformer",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 90,
+  "sent": 1805,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 91,
+  "sent": 1805,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 92,
+  "sent": 2594,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 93,
+  "sent": 1736,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 94,
+  "sent": 2925,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 95,
+  "sent": 1664,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 96,
+  "sent": 2925,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 97,
+  "sent": 1559,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 98,
+  "sent": 2632,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 99,
+  "sent": 267,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 100,
+  "sent": 2373,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 101,
+  "sent": 1262,
+  "system": "lstm",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 102,
+  "sent": 364,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": true
+ },
+ {
+  "item": 103,
+  "sent": 1664,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 104,
+  "sent": 680,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 105,
+  "sent": 2373,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 106,
+  "sent": 313,
+  "system": "mt5",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 107,
+  "sent": 1869,
+  "system": "transformer",
+  "source": "bilalfaye/english-wolof-french-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 108,
+  "sent": 805,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 109,
+  "sent": 2493,
+  "system": "mt5",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": false
+ },
+ {
+  "item": 110,
+  "sent": 2800,
+  "system": "lstm",
+  "source": "galsenai/french-wolof-translation",
+  "is_repeat": true
+ }
+]

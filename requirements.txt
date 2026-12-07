@@ -1,0 +1,12 @@
+torch
+transformers
+accelerate
+sentencepiece
+protobuf
+sacrebleu
+datasets
+huggingface_hub
+pandas
+numpy
+scipy
+pyarrow

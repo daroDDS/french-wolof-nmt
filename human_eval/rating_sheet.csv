@@ -1,0 +1,123 @@
+item,french_source,wolof_translation,adequacy_1to5,fluency_1to5,comment
+1,"La nuit dernière, il y a eu une lune de sang, comme vous l'avez décrit.","Guddi gi weesu, amoon na deret, melni xam nga ko.",3,2, missing the word lune and the last part of the sentence is mistranslated
+2,Je ne suis pas surpris qu'ils aient été compatissants,Jaaxle wuma ni dañu ko bàyyi,4,4,the last word is mistranslated
+3,Ce document avertissait clairement sur des quantités de pluies supérieures à équivalentes aux moyennes saisonnières 1981-2010 sont attendues sur toute la bande sahélienne.,Këyit bii dafa leer ci ay taw yu gëna kawe ci atum 1920208.,2,2,only the first part was translated and the date also is not correct
+4,On va lui botter le cul!,Dina nu dóor mbagg mi!,3,3,the last word is mistranslated
+5,"Je comprends, mais on ne loue pas.","Xamnaa loolu, waaye luwe wunu.",5,5,correct
+6,"Certains pensent que vous espionnez pour le samouraï, ou la princesse loup.","Ñenn ñi dañu jàpp ni dangay yuuxu ngir Samurai, wala prinses luu.",4,4,just the word espionnez is badly translated
+7,"Le petit prince, alors, ne put contenir son admiration :",Ndoomu buur si ne ko: Ndoomu buur si daldi dem:,1,1,only le petit prince is correctly translated
+8,Il n'a jamais eu l'impression de vous devoir quelque chose.,Musu ma yëg ni daf la wara fay dara.,4,4,just it uses the 3rd pronoun instead of the first pronoun
+9,"Il n’y a rien à comprendre, dit l’allumeur. La consigne c’est la consigne. Bonjour.","Amul lenn lu muy xam, waxalkat bu mag bi.",2,2,the second sentence is badly corrected
+10,Ce dernier s’attend d’ailleurs à d’autres mesures salutaires de la part de l’entreprise française.,Li mujj a xaar ci yeneen mbiri liggéeyukaayi Farãas yi.,1,1,
+11,"Je comprends, mais on ne loue pas.","Xamnaa loolu, waaye dunu ko luwe.",5,5,
+12,"Je reçois dans mon cabinet des Sénégalais de tous horizons souhaitant me commettre comme conseil ou expert sur des dossiers relevant de mes compétences, rien de plus légal.","Maa ngi doon jot ci sama barabu askan wi di maye ni xel mi wala jàng ci ay dokimaa yuy wane ni jàng nañu ci mbir mi, amul benn njariñ.",2,2,
+13,"Je reçois dans mon cabinet des Sénégalais de tous horizons souhaitant me commettre comme conseil ou expert sur des dossiers relevant de mes compétences, rien de plus légal.","Maa ngi jot ci sama liggéeyu Senegaal bu nekk ci bëgg-bëgg bu mel nii, ni ab kàngam wala ci samay xam-xam, loolu moo gën a jaarul yoon.",2,2,
+14,216 barils de rhum.,216 ci sedd.,2,2,only the number is good
+15,Ils venaient d'elle.,Ñu ngi woon ci moom.,5,5,
+16,"Je comprends, mais on ne loue pas.","Xamnaa loolu, waaye dunu ko sargal.",5,5,
+17,"J'ai entendu que le capitaine Jang est revenu à Shilla, et que vous lui avez confié l'escorte de votre navire marchand.","Dégg naa ni Kapiteen Jang mingi dellusi ci Shilla, ni nga ko jëlee ci sa gaal jënd ak jaay.",4,3,the last part doesn't sound natural
+18,- Ça arrive souvent?,- Ndax dafay faral di am?,5,5,good
+19,"La loi 2007 sur le gouvernement du Pays de Galles (Government of Wales Act de 2017) octroie à l’assemblée galloise le pouvoir de modifier son nom.
+","Yoon bu 2007 ci nguur gi ci nguur gi ci nguur gi ci Galles (NAGGE) ci Wac City City, Acrot ci nguur gi ñu ngi ko soppi ci nguur gi.",2,2,incomprehensible
+20,"Il ne s'est pas entendu avec le président de la Cour suprême, Badio Camara, ne s'est pas entendu avec son supérieur, Amadou Bâ.","Déggul ci njiitu réew mi, Badio Cura, déggul ak kilifaam, Amadu Bhron.",4,3, this part Il ne s'est pas entendu is wrong
+21,Ils venaient d'elle.,Ñu ngi ànd ak moom.,1,1,wrong
+22,"Feinstein a reçu en juillet dernier de la part de Ford la lettre décrivant en détail les allégations contre Kavanaugh, et la divulgation a eu lieu début septembre, mais Feinstein a nié que la fuite venait de son bureau.
+","Feinstein jotna ci weeru sulet bi ñu genni ci Kavanaugh bataaxal bi ñu sukkandikoo ci ndoortelu septembre, waaye Feinstein xamlena ni daw bi mungi joge ci biro bi.",1,1,incomprehensible
+23,"Cette page est accessible facilement à partir d'une seule adresse Web, ce qui la rend facile à mémoriser et à écrire pour les étudiants qui ne savent pas utiliser un clavier et qui ont des problèmes d'orthographe.
+","Xët bii dafa yomb di dem ci benn adres Web, loolu moo tax mu yomb ci anam wu yomb, te loolu dafay yomb ñu baña jëfandikoo krem galass bu amul benn sikk.",1,1,wrong
+24,Ce dernier s’attend d’ailleurs à d’autres mesures salutaires de la part de l’entreprise française.,Bii dina xaar ci yeneen natt yi ñu bokk ci liggéeyu liggéeyukaay bi.,1,1,incomprehensible
+25,"""Chaque moment raconte votre histoire"".","""Saa yu nekk dafay nettali sa jaar-jaar.""",5,5,good
+26,Il n'a jamais eu l'impression de vous devoir quelque chose.,Musu ma yëg ni amna lu la wara fay.,4,4,just it uses the 3rd pronoun instead of the first pronoun
+27,On va lui botter le cul!,Dina nu ko dóor mbagg mi!,3,3,the last part mistranslated
+28,On va lui botter le cul!,Danuy dóor mbaam xuux bi!,3,3,the last part mistranslated
+29,"Il ne s'est pas entendu avec le président de la Cour suprême, Badio Camara, ne s'est pas entendu avec son supérieur, Amadou Bâ.","Dégluwul ak njiitu àttekaay bi gëna mag, Baay Camara, dégluwul ak njiitu réew mi, Amatu Bà.",4,3,
+30,Il oublie qu’ils ont des dossiers de détournements dans les tiroirs que jamais un magistrat sénégalais n’a osé traiter.,Dafay fàtte ne am nañu ay dokimaa yu ñuy yóbbu ci tirbinaal yi ni doomu Senegaal mësul a def.,3,2,
+31,"Feinstein a reçu en juillet dernier de la part de Ford la lettre décrivant en détail les allégations contre Kavanaugh, et la divulgation a eu lieu début septembre, mais Feinstein a nié que la fuite venait de son bureau.
+","Ci weeru mee ci weeru sulet ci weeru sulet bi ci weeru Suye ci weeru Suliye bi mujje nañu ko bu baax ba pare, waaye Feinstein moo ko xamle, waaye Feinstein xamle na ni li ko waral mooy yoon wi di doxee.",1,1,incomprehensible
+32,Je ne suis pas surpris qu'ils aient été compatissants,Jaaxle wuma ci ni ñu ko mënee woon,3,3,the last part is wrong
+33,KTI propose des usines à glace modernes et mobiles adaptées à la production industrielle.,KIT dafay wax usine yu jamonoy glaas ak aparey yu bari te mën nañu ko defar ci liggéey bi.,3,1,incomprehensible
+34,Il a raison.,Wax na dëgg.,5,5,correct
+35,Ce forum se tiendra dans un contexte marqué par les violentes manifestations du mois de mars dernier.,Diskur bii dina ñëw ci jamono yu tiis yi ci weeru màrs bi weesu.,4,3,Understandable but clearly unnatural
+36,Il oublie qu’ils ont des dossiers de détournements dans les tiroirs que jamais un magistrat sénégalais n’a osé traiter.,Li ñu fàtte ne am nañu ay dokimaa yu bari ci raŋ yi ne du mës a am ndam.,2,1,incomprehensible
+37,"Sonko a la charirure, le savoir (diplomé de l'ENA) et le patriotisme pour diriger le Senegal.","Sónko amna kaaraange, xam-xam (jàngat ENA) ak bëgg-bëggu nguur gi ngir jiite Senegal.",5,5,good
+38,"""Chaque moment raconte votre histoire"".","""Saa ngi nettali sa jaar-jaar.""",4,4,
+39,"J'ai entendu que le capitaine Jang est revenu à Shilla, et que vous lui avez confié l'escorte de votre navire marchand.","Dégg naa ni Kapiteen Jang dellusi na ci Shilla, te wóolu nga ko ci sa gaalu jënd ak jaay.",5,5,correct
+40,"Tu vas me faire une crise cardiaque, qu'est-ce qui ne va pas chez toi?","Yaa ngi may def arret karjaak, lu xew ci sa kër?",4,4,
+41,Ils venaient d'elle.,Ñu ngi doon fayyu.,1,1,incorrect
+42,"Tu vas me faire une crise cardiaque, qu'est-ce qui ne va pas chez toi?","Danga may def arret karjaak, lu xew ci sa kër?",4,4,the last part is not natural
+43,"Cette page est accessible facilement à partir d'une seule adresse Web, ce qui la rend facile à mémoriser et à écrire pour les étudiants qui ne savent pas utiliser un clavier et qui ont des problèmes d'orthographe.
+","Xët boobu mën nañu ko mëna dem ci benn adres Web, moo tax ñu yomb di fàttaliku ndongo yi ñu jëfandikoo ay jafe-jafe ak ay jafe-jafe yuy jëfandikoo ay jafe-jafe ak ay jafe-jafe.",1,1,incomprehensible
+44,- Ça arrive souvent?,- Ndax dafay faral di am?,5,5,
+45,"On peut rappeler que cela fait maintenant 40 ans que ce conflit, avec les indépendantistes, secoue la Casamance, dans une situation de ni guerre ni paix, ces dernières années.","Mën nanu fàttali ni loolu léegi defna 40 at ci xeex bii, ci anam wumu mëna doon, dañuy yëngal Casam, ci benn jafe-jafe ci at yii weesu, ci anam wumu mëna doon.",3,3,hard to understand
+46,"M. le stagiaire, monsieur!","M. stagiaire, kilifa gi!",4,4,
+47,"Pour la première fois, l'année dernière, la Chine a exporté plus de voitures que l'Allemagne et a dépassé les États-Unis en tant que plus grand marché pour cette industrie.
+","Lu weesu yoon wu njëkk wi, at mi weesu, Chine dafa mujjee nekk oto bi gëna mag ci Allemagne, daal di ni marse bu mag bi ci wàllu liggéey.",3,3,some parts are mistranslated
+48,"Et le géographe, ayant ouvert son registre, tailla son crayon. On note d’abord au crayon les récits des explorateurs. On attend, pour noter à l’encre, que l’explorateur ait fourni des preuves.","Gëstukat bi ne ko:Dama leen di jàppam, talaalaam crayon bi. Li ko tax a jóg mooy crayon yi ñu ngi xaar ci crayon yi.",1,1,wrong
+49,Ce document avertissait clairement sur des quantités de pluies supérieures à équivalentes aux moyennes saisonnières 1981-2010 sont attendues sur toute la bande sahélienne.,Këyit boobu dafa doon xaar bu baax ci ay taw yu ëpp ci ñaari fan yii atum 1981 - ñu ngi xaar ci mbooloo mi gëna kawe.,2,2,some parts are missing
+50,216 barils de rhum.,216 ba ñu sedd.,1,1,wrong
+51,- Ça arrive souvent?,- Ndax dafay faral di am?,5,5,excellent
+52,"La loi 2007 sur le gouvernement du Pays de Galles (Government of Wales Act de 2017) octroie à l’assemblée galloise le pouvoir de modifier son nom.
+",Yoon 2007 ci nguur giy saytu koom-koomu réew mi ci Galles (GRANCC) nangu nañu ko ci kuréel giy soppi kër giy soppi seen tur.,4,4,
+53,"Il n’y a rien à comprendre, dit l’allumeur. La consigne c’est la consigne. Bonjour.",Taalkat bi ne ko: Amul dara luñu mëna xam. Komànd bi mooy ndigal li. Jàmm nga.,4,4,just the bonjour was mistranslated
+54,"M. le stagiaire, monsieur!","M. stagiaire, kilifa gi!",4,4,
+55,On est où?,Lan lañu?,1,1,wrong
+56,KTI propose des usines à glace modernes et mobiles adaptées à la production industrielle.,KTI dafa wax ci usine yu bees yi ci glaas yu bees yi ak ci liggéeyu liggéey bi.,1,1,incomprehensible
+57,"Feinstein a reçu en juillet dernier de la part de Ford la lettre décrivant en détail les allégations contre Kavanaugh, et la divulgation a eu lieu début septembre, mais Feinstein a nié que la fuite venait de son bureau.
+","Su nu sukkandikoo ci weeru Suye bu njëkk bi ci weeru Suwe bi, mungi wey di wax ci ay ligeeykat yu gina kawe yi.",1,1,wrong
+58,"Sonko a la charirure, le savoir (diplomé de l'ENA) et le patriotisme pour diriger le Senegal.","Sónko amna taaram, xam-xamam (ENA) ak patriot askan wi ngir jiite Senefiis bi.",3,2,
+59,Ce dernier s’attend d’ailleurs à d’autres mesures salutaires de la part de l’entreprise française.,Bii dina xaar ci yeneen natt yi ñu bokk ci liggéeyu liggéeyukaay bi.,2,1,
+60,"Si le déboulonnement du régime en place en 2024 doit passer par nos cotisations, nous cotiserons alors.","Su ko defee ci nguur gi ci atum 2024 dafa war a jaar ci sunuy xaalis, kon noo ngi wéy di def.",4,4,almost correct
+61,"M. le stagiaire, monsieur!","M. stagiaire, kilifa gi!",5,5,
+62,- Je vous envoie Peppuccio.,- Maa ngi lay yónnee Peppuccio.,5,5,
+63,Ce dernier s’attend d’ailleurs à d’autres mesures salutaires de la part de l’entreprise française.,Mu ngi xaar yeneen matukaay yu ñuy dalal ci liggéeyukaay bu Farãas.,3,3,almost correct
+64,"On peut rappeler que cela fait maintenant 40 ans que ce conflit, avec les indépendantistes, secoue la Casamance, dans une situation de ni guerre ni paix, ces dernières années.","Leegi mën nanu fàttali ni loolu amee 40 at ci xeex boobu, ak ñiy xeex ak moom seen bopp, ci Caam, ci jafe-jafe yu mujj yi, ci jamono yii weesu.",3,3,almost correct
+65,"Cette page est accessible facilement à partir d'une seule adresse Web, ce qui la rend facile à mémoriser et à écrire pour les étudiants qui ne savent pas utiliser un clavier et qui ont des problèmes d'orthographe.
+","Xët wii mën na yomb ci benn adreswebweb, te loolu dafay yomb a fàttaliku ak bind ngir ndongo yi xamul ni ñuy jëfandikoo kàddu ak ñu am jafe-jafe ortograafi.",4,4,
+66,"Et le géographe, ayant ouvert son registre, tailla son crayon. On note d’abord au crayon les récits des explorateurs. On attend, pour noter à l’encre, que l’explorateur ait fourni des preuves.","Gëstukat bi ne ko: Gëstukat bi ubbeeku, salar bi, sa klayon bi ñu jëkk a ngi ko wër, di xool ay leeral yuy tàkk, di xaar ay leeral yu am solo.",1,1,incomprehensible
+67,"Si le déboulonnement du régime en place en 2024 doit passer par nos cotisations, nous cotiserons alors.","Su ñu soppi nguur gi ci atum 2024 dafa war a jaar ci sunuy xaalis, dina ñu ko bàyyi.",2,2,the last part was mistranslated and it changes the meaning of the sentence
+68,"Tu vas me faire une crise cardiaque, qu'est-ce qui ne va pas chez toi?","Yaa ngi may arr arret karjaak, lu xew ci sa kër?",2,2,
+69,Il oublie qu’ils ont des dossiers de détournements dans les tiroirs que jamais un magistrat sénégalais n’a osé traiter.,Mu fàtte ne am nañu ay dokimaa yu doy waar ci balu Senegaal du mës a def dara.,2,2,
+70,"On peut rappeler que cela fait maintenant 40 ans que ce conflit, avec les indépendantistes, secoue la Casamance, dans une situation de ni guerre ni paix, ces dernières années.","Mën nanu fàttali ni leegi 40 at la xeex bii, ak kilifa yi, yëngal Casamance, ci jafe-jafe ak jàmm, at yii weesu.",3,2,some missing words slightly change the meaning of the sentence
+71,Et beaucoup d’expériences dans l’art moderne semblent ne plus mettre en avant la beauté.,"Ay jaar-jaar yu bari ci artu jamono jii, dafa mel ni li gën a am solo laata muy gën a rafet.",1,1,wrong
+72,"Il ne s'est pas entendu avec le président de la Cour suprême, Badio Camara, ne s'est pas entendu avec son supérieur, Amadou Bâ.","Dégluwul ak njiitu réew mi gëna mag, Badio, Craamaama, dégguñu ko ak Ku mag ki.",2,2,
+73,Je ne suis pas surpris qu'ils aient été compatissants,Jaaxle wuma ci ni ñu ànd ak moom,4,4,
+74,Et beaucoup d’expériences dans l’art moderne semblent ne plus mettre en avant la beauté.,Ak ay jafe-jafe yu bari ci réew mi dafa melni lu ëpp taar.,1,1,wrong
+75,"Pour la première fois, l'année dernière, la Chine a exporté plus de voitures que l'Allemagne et a dépassé les États-Unis en tant que plus grand marché pour cette industrie.
+","Bi njëkkee, at mi weesu, Chine moo gëna am oto ci Allemagne ak Etats Unis gëna mag ci Etats Unis.",2,2,the first part is almost correct and the second totally wrong
+76,"Si le déboulonnement du régime en place en 2024 doit passer par nos cotisations, nous cotiserons alors.",Bu ñu sukkandikoo ci nguur giy saytu koom-koomu nguur gi dafa war a jaar ci sunuy ngëneel.,1,1,incomplete and not natural
+77,Ce document avertissait clairement sur des quantités de pluies supérieures à équivalentes aux moyennes saisonnières 1981-2010 sont attendues sur toute la bande sahélienne.,Kompaañi bi dafa leer ni dafa leer ci ay jafe-jafe yu bari ci weeru féewiriyee atum 1981.,1,1,wrong
+78,"Il n’y a rien à comprendre, dit l’allumeur. La consigne c’est la consigne. Bonjour.","Juuyeer bi ne ko: Amul dara lu ñu xamul, ne ko: Jàmm nga am.",1,1,incomprehensible
+79,"Le petit prince, alors, ne put contenir son admiration :","Ndoomu buur si, bañ a gëmloo ko:",2,2,
+80,Ou à New York.,Wala New York.,5,5,correct
+81,Je ne suis pas surpris qu'ils aient été compatissants,Jaaxle wuma ci ni ñu ko mënee woon,2,2,the last part changed the meaning
+82,Ou à New York.,Wala New York.,5,5,correct
+83,Il n'a jamais eu l'impression de vous devoir quelque chose.,Musu yëg ni daf la wara bor.,2,2,
+84,"Certains pensent que vous espionnez pour le samouraï, ou la princesse loup.","Ñenn ñi dañu jàpp ni dangay woowe mbëggeel, wala prinses buu bi.",1,1,wrong
+85,"Sonko a la charirure, le savoir (diplomé de l'ENA) et le patriotisme pour diriger le Senegal.","Sónko jël na tank bi, xam nañu ko (NENA) ak ñiy jiite réew mi.",1,1,wrong
+86,"On peut rappeler que cela fait maintenant 40 ans que ce conflit, avec les indépendantistes, secoue la Casamance, dans une situation de ni guerre ni paix, ces dernières années.","Mën nanu fàttali ni leegi 40 at la xeex bii, ak kilifa yi, yëngal Casamance, ci jafe-jafe ak jàmm, at yii weesu.",3,3,almost correct
+87,Ce forum se tiendra dans un contexte marqué par les violentes manifestations du mois de mars dernier.,Ndaje bii dafay taxaw ci jamonoy jafe-jafe yu metti ci ñaxtu weeru mars bu mujj bi.,5,5,correct
+88,"""Chaque moment raconte votre histoire"".","""Sa saa yu nekk dafay nettali sa jaar-jaar.""",4,4,just the first word was not needed
+89,"Le petit prince, alors, ne put contenir son admiration :",Ndoomu buur si ne ko: Ndoomu buur si daldi daldi taxaw.,2,2,
+90,Il a raison.,Waxna dëgg.,5,5,correct
+91,Il a raison.,Wax na dëgg.,5,5,correct
+92,KTI propose des usines à glace modernes et mobiles adaptées à la production industrielle.,KTI dafay wane usine galass yu bees ak mobile yuñ mëna defar ci liggéeyum liggéeyukaay yi.,3,3,almost correct only the last part is wrong
+93,"Pour la première fois, l'année dernière, la Chine a exporté plus de voitures que l'Allemagne et a dépassé les États-Unis en tant que plus grand marché pour cette industrie.
+","Bi ñuy njëkka dem, Chine dafa jël oto yu ëpp Allemagne, ñàkk Etats Unis ni marse bi gëna mag ci liggéey bii.",2,2,
+94,"La nuit dernière, il y a eu une lune de sang, comme vous l'avez décrit.","Guddi gi weesu, amoon na weer wu deret, ni nga ko waxoon.",5,5,correct
+95,On est où?,Fan lanu nekk?,5,5,correct
+96,"La nuit dernière, il y a eu une lune de sang, comme vous l'avez décrit.","Demb ci guddi gi amoon na benn deret bu deret, melni nga ko wax.",3,3,
+97,Ce forum se tiendra dans un contexte marqué par les violentes manifestations du mois de mars dernier.,Màngoo bi mungi taxawoon ci ab ngëneel ci weeru màrse bu mujj bi ci weeru màrse weesu.,1,1,wrong
+98,Et beaucoup d’expériences dans l’art moderne semblent ne plus mettre en avant la beauté.,Te jaar-jaar yu bari ci art bu bees bi dañu mel ni duñu def lu jëm ci taar.,4,4,not enough natural
+99,"La loi 2007 sur le gouvernement du Pays de Galles (Government of Wales Act de 2017) octroie à l’assemblée galloise le pouvoir de modifier son nom.
+",Yoon atum 2007 ci nguuru réewum Gaal (Gowernoo bu Kawe bu 2017) jël na nguur gi ñu soppi turam.,4,4,
+100,- Je vous envoie Peppuccio.,- Maa ngi lay yónnee Puucio.,5,5,correct
+101,Ou à New York.,Wala New York.,5,5,correct
+102,On va lui botter le cul!,Dina nu ko dóor mbagg mi!,4,4,just the last part is not correct
+103,On est où?,Fan lanu nekk?,5,5,correct
+104,216 barils de rhum.,207 barils sedd.,1,1,wrong
+105,- Je vous envoie Peppuccio.,- Maa ngi lay yónnee Piccolo.,3,3,just the name Peppuccio is modified
+106,"J'ai entendu que le capitaine Jang est revenu à Shilla, et que vous lui avez confié l'escorte de votre navire marchand.","Dégg naa ni Kapiteen Jang dellusi na Shilla, nga wóolu ko sa gaal jënd ak jaay.",5,5,correct
+107,"Certains pensent que vous espionnez pour le samouraï, ou la princesse loup.","Ñenn ñi dañu jàpp ni dangay yuurnukat ci mbëggeel, wala prinses bu Luu.",4,4,almost correct just the word samouraï is incorrect
+108,"Je reçois dans mon cabinet des Sénégalais de tous horizons souhaitant me commettre comme conseil ou expert sur des dossiers relevant de mes compétences, rien de plus légal.","Maa ngi jot ci sama biro bu Senegaal yi ci àdduna bi yépp ñu bëgga jàppale ma nekk njiit wala xam-xam ci dokimaa yu am solo, amul lenn lu gën a woyof.",3,3,almost correct
+109,"Et le géographe, ayant ouvert son registre, tailla son crayon. On note d’abord au crayon les récits des explorateurs. On attend, pour noter à l’encre, que l’explorateur ait fourni des preuves.","Gëstukat bi ubbi kàddoom, tàllal krayonam. Noo ngi xoolaat ci krayon bi ay nettalikat yi. Noo ngi xaar, ngir yónnee encre bi, sàcckat bi joxe ay firnde.",1,1,wrong
+110,"Le petit prince, alors, ne put contenir son admiration :",Ndoomu buur si ne ko: Ndoomu buur si daldi dem:,1,1,incorrect
