@@ -1,0 +1,38 @@
+# Transformer encoder-decoder from scratch (Pre-LN). Same data, tokenizer, batching,
+# label smoothing, stopping rule and decoding as the LSTM, for a fair comparison.
+seed: 13
+
+data:
+  train: data/final/train_clean_100.jsonl
+  dev: data/final/dev.jsonl
+  spm: artifacts/spm/spm_joint_8k.model
+  max_tokens: 6000
+  max_sentences: 256
+
+model:
+  name: transformer
+  d_model: 256
+  n_heads: 4
+  d_ff: 1024
+  enc_layers: 6
+  dec_layers: 6
+  dropout: 0.3
+  attn_dropout: 0.1
+
+train:
+  max_epochs: 60          # cap only; early stopping (patience) should end every run
+  lr: 0.0005              # peak learning rate, reached at the end of warmup
+  scheduler: inverse_sqrt # linear warmup, then lr ~ 1/sqrt(step)
+  warmup_steps: 1000
+  betas: [0.9, 0.98]
+  eps: 1.0e-9
+  label_smoothing: 0.1
+  clip_grad: 1.0
+  patience: 3
+  log_every: 100
+  max_hours: 10
+
+eval:
+  dev_max_sentences: 0
+  max_len_a: 1.5
+  max_len_b: 10

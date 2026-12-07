@@ -1,0 +1,32 @@
+# LSTM encoder-decoder with Luong attention. Every run saves a copy of its config.
+seed: 13
+
+data:
+  train: data/final/train_clean_100.jsonl
+  dev: data/final/dev.jsonl
+  spm: artifacts/spm/spm_joint_8k.model
+  max_tokens: 6000        # token budget per batch (batch size x longest sentence)
+  max_sentences: 256      # cap, so batches of very short sentences stay reasonable
+
+model:
+  name: lstm
+  emb_dim: 256
+  enc_hidden: 256         # per direction; decoder hidden = 512
+  layers: 2
+  dropout: 0.3
+
+train:
+  max_epochs: 60          # cap only; early stopping (patience) should end every run
+  lr: 0.001
+  scheduler: plateau      # halve lr when dev chrF stops improving
+  warmup_steps: 0         # used by the Transformer (scheduler: inverse_sqrt)
+  label_smoothing: 0.1
+  clip_grad: 1.0
+  patience: 3             # early stopping: epochs without dev chrF improvement
+  log_every: 100          # steps
+  max_hours: 10           # safety limit for one run
+
+eval:
+  dev_max_sentences: 0    # 0 = whole dev set
+  max_len_a: 1.5          # max output length = a * source length + b
+  max_len_b: 10

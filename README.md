@@ -34,26 +34,44 @@ Findings:
 
 | Path | Content |
 |---|---|
-| `code.py` | The whole study in one script: data download, audit, cleaning and splits, external test sets and decontamination, tokenizer, training of all models, translation, scoring, significance tests, human-evaluation statistics |
-| `requirements.txt` | Python packages |
-| `dataset.csv` | Link to the dataset; `code.py` downloads the corpus from Hugging Face and saves it here |
-| `human_eval/` | The native-speaker rating sheet and the key that maps items to systems |
+| `scripts/` | Data audit, external test sets, cleaning and splits, tokenizer, length filter, run scripts, mT5 and NLLB scripts, scoring, human evaluation, figure |
+| `src/` | LSTM and Transformer models (PyTorch, from scratch), data loading, training loop, greedy and beam-search decoding, translation |
+| `configs/` | Hyperparameters of the LSTM and Transformer |
+| `tests/` | Unit tests for both models (`pytest tests`) |
+| `human_eval/` | The native-speaker rating sheet and `.key.json`, which maps items to systems |
 | `report/` | Final report (PDF) and defense slides |
 
 ## Running it
 
+Run everything from the repository root, in this order:
+
 ```bash
 pip install -r requirements.txt
-python code.py
+
+# 1. Data
+python scripts/audit_dataset.py            # corpus statistics
+python scripts/fetch_external.py           # MAFAND-MT test (GitHub) and FLORES+ devtest (needs `hf auth login`, gated)
+python scripts/clean_and_split.py          # cleaning, decontamination, leakage-free splits, 25/50/100% subsets
+python scripts/check_external_family.py    # overlap of MAFAND train/dev and FLORES dev with the training set
+python scripts/train_tokenizer.py          # shared 8k SentencePiece model
+python scripts/filter_length.py            # same over-long pairs removed for every model
+
+# 2. From-scratch models (3 seeds each), then beam-search translation
+bash scripts/run_lstm_all.sh
+bash scripts/run_transformer_all.sh
+bash scripts/translate_all.sh
+
+# 3. Pretrained models (we ran these on Kaggle GPUs; see the usage notes at the top of each script)
+torchrun --nproc_per_node 2 scripts/train_mt5.py --data-dir <folder with data/final> --run-name mt5_clean100
+python scripts/nllb_translate.py --data-dir <folder with data/final>
+
+# 4. Results
+python scripts/score.py                    # chrF++, BLEU, per source, seed means, paired bootstrap, training cost
+python scripts/human_eval.py analyze       # statistics of the native-speaker ratings
+python scripts/make_figure.py              # learning-curve figure of the report
 ```
 
-A full run retrains everything (24 scratch runs, 3 mT5 runs, NLLB translation) and takes about one to two days on a single mid-range GPU; mT5 is not practical without a GPU. The script can be stopped and restarted: finished steps are skipped. A quick end-to-end check on a tiny subset:
-
-```bash
-WOLOF_SMOKE=1 WOLOF_SKIP_NLLB=1 python code.py
-```
-
-GPU training is not bit-for-bit deterministic, so re-run scores differ slightly from the tables, typically within the reported seed standard deviations. FLORES is read from FLORES+ on Hugging Face when you have access to it, otherwise from the public FLORES-200 release.
+The LSTM and Transformer were trained on an Apple M4 MacBook (MPS); mT5-small and NLLB-200 on Kaggle Tesla T4 GPUs. Finished runs are skipped when a run script is restarted. GPU training is not bit-for-bit deterministic, so re-run scores differ slightly from the report, typically within the reported seed standard deviations.
 
 ## Data
 
